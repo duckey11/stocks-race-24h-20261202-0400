@@ -13,7 +13,7 @@
 //     1.2% stop-loss from average cost, or a 2% trailing stop from the peak
 //     high since entry, or a 480-bar maximum hold;
 //   * risk: no new risk once equity is 8% off its peak; flatten everything
-//     at 12% off peak. Positions are 25% of equity (cap 50%), at most one
+//     at 12% off peak. Positions are 25% of equity (cap 40%), at most one
 //     per asset, so at most 100% invested and drawdowns stay small.
 //
 // Everything is deterministic: fixed symbol order, no clock, no randomness,
